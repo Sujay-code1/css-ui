@@ -1,0 +1,351 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+/* ---------- HEADER ---------- */
+header {
+  width: 100%;
+  height: 4rem;
+  background-color: #dcdcdc;
+  padding: 0 1rem;
+}
+
+header nav {
+  height: 100%;
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 90rem;
+  margin: auto;
+}
+
+header nav .links {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  text-decoration: none;
+}
+
+.links h1 {
+  color: blue;
+}
+
+.links a {
+  text-decoration: none;
+  color: black;
+}
+
+.btns {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+.btns a {
+  text-decoration: none;
+  font-weight: 400;
+}
+
+.btns button {
+  height: 3rem;
+  width: 8rem;
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: 800;
+}
+
+/* Hide header links on smaller screens */
+@media (max-width: 920px) {
+  header nav .links a {
+    display: none;
+  }
+}
+
+/* ---------- VISIBILITY SECTION ---------- */
+.visibility {
+  max-width: 30rem;
+  margin: 5rem auto;
+  text-align: center;
+  padding: 0 2rem;
+}
+
+.visibility h2 {
+  color: black;
+  font-weight: 800;
+  font-family: cursive;
+}
+
+.visibility h2 span {
+  color: blue;
+  font-family: cursive;
+}
+
+.visibility p {
+  margin-top: 1rem;
+}
+
+/* ---------- TRUCKLOAD SECTION ---------- */
+.truckload {
+  width: 100%;
+  padding: 2rem 1rem;
+}
+
+.truckload .wrapper {
+  max-width: 80rem;
+  margin: auto;
+  background-color: #f0f0f0;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  border-radius: 10px;
+}
+
+.truckload .chotu-nav {
+  width: 100%;
+  padding: 10px 0;
+  display: flex;
+  justify-content: space-evenly;
+  background-color: #dcdcdc;
+  border-radius: 50px;
+  position: relative;
+}
+
+.truckload .chotu-nav .slider {
+  background-color: #f1ad03;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 33.33%;
+  border-radius: 50px;
+}
+
+.truckload .chotu-nav .menu {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  z-index: 1;
+}
+
+.menu img {
+  height: 30px;
+  width: 30px;
+}
+
+.grid-items img {
+  height: 55px;
+  width: 55px;
+}
+
+.truckload .chotu-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.truckload .chotu-container p {
+  font-size: 15px;
+  color: rgba(0, 0, 0, 0.853);
+}
+
+.truckload .chotu-container h3 {
+  font-size: 30px;
+  color: rgba(0, 0, 0, 0.452);
+}
+
+.truckload .chotu-container .grid,
+.truckload .chotu-container .grid2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  padding: 2rem;
+  gap: 2rem;
+  border-radius: 10px;
+}
+
+.truckload .chotu-container .grid {
+  background-color: #dcdcdc;
+}
+
+.truckload .chotu-container .grid2 {
+  background-color: transparent;
+}
+
+.grid-items {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.truckload .chotu-container .grid img {
+  background-color: #f1ad03;
+  border-radius: 100%;
+  padding: 10px;
+}
+
+.truckload .chotu-container .grid2 img {
+  background-color: #0197fe;
+  border-radius: 100%;
+  padding: 10px;
+}
+
+.truckload .chotu-container button.reach-btn {
+  background-color: transparent;
+  border-color: rgba(0, 0, 0, 0.466);
+  width: fit-content;
+  padding: 14px 22px;
+  border-radius: 10px;
+  margin-top: 1rem;
+  align-self: center;
+}
+
+/* ---------- MARKETPLACE ---------- */
+.truckload .marketplace {
+  max-width: 80rem;
+  margin: 2rem auto;
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 25rem;
+}
+
+.truckload .marketplace img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: brightness(60%);
+}
+
+.truckload .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.truckload .overlay h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.truckload .overlay .marketplace-icon img {
+  width: 3rem;
+  margin-bottom: 1rem;
+  background-color: #f1ad03;
+  border-radius: 50%;
+  padding: 0.5rem;
+}
+
+.truckload .overlay p {
+  font-size: 1rem;
+  max-width: 40rem;
+  line-height: 1.6;
+  margin-top: 1rem;
+}
+
+.truckload .overlay button {
+  background-color: #0197fe;
+  color: white;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 5px;
+  width: fit-content;
+  margin-top: 3rem;
+}
+
+/* ---------- MOBILE RESPONSIVENESS ---------- */
+@media (max-width: 768px) {
+  header {
+    height: auto;
+    padding: 1rem;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .links h1 {
+    font-size: 1.4rem;
+  }
+
+  .btns button {
+    width: 100%;
+  }
+
+  .visibility {
+    margin: 3rem auto;
+    padding: 0 1rem;
+  }
+
+  .visibility h2 {
+    font-size: 1.3rem;
+  }
+
+  .truckload .wrapper {
+    padding: 1rem;
+  }
+
+  .chotu-nav {
+    flex-direction: column;
+    border-radius: 10px;
+  }
+
+  .truckload .chotu-container h3 {
+    font-size: 1.1rem;
+  }
+
+  .truckload .chotu-container .grid,
+  .truckload .chotu-container .grid2 {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 1rem;
+  }
+
+  .grid-items {
+    flex-direction: row;
+    gap: 1rem;
+  }
+
+  .marketplace {
+    height: auto;
+  }
+
+  .overlay h2 {
+    font-size: 1.5rem;
+  }
+
+  .overlay p {
+    font-size: 0.9rem;
+  }
+
+  .overlay button {
+    margin-top: 2rem;
+  }
+}
